@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 1",
+    "quantity": 2,
+    "revenue": 300
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 2",
+    "quantity": 3,
+    "revenue": 450
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 3",
+    "quantity": 4,
+    "revenue": 600
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 4",
+    "quantity": 5,
+    "revenue": 750
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 5",
+    "quantity": 6,
+    "revenue": 900
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 6",
+    "quantity": 7,
+    "revenue": 1050
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 7",
+    "quantity": 8,
+    "revenue": 1200
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 8",
+    "quantity": 9,
+    "revenue": 1350
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 9",
+    "quantity": 10,
+    "revenue": 1500
+  },
+  {
+    "date": "2026-03-26",
+    "drink": "Coffee 10",
+    "quantity": 1,
+    "revenue": 150
+  }
+]
